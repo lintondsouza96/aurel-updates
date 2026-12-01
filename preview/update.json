@@ -1,4 +1,4 @@
 {
-  "payload": "{\"version\":1793609522,\"bundle\":\"bundle-1793609522.zip\",\"sha256\":\"c2a8844d16975af5f8ca0000188d0553863c2c5b682379bff7d7b6011287a6d2\",\"minNativeApi\":2,\"notes\":\"Budgets add up from categories, donation share, investment targets, usual-day average, one-tap updates\",\"publishedAt\":\"2026-11-02T08:52:17.650Z\"}",
-  "signature": "b1167c79e619ca0b138454adb995dadc4086db66e2b08bf21d4a315265caa6f5ed29c08f2038b410c475cd821815126cc497d3a965bea5ef55d3ea9cda3b8e0f"
+  "payload": "{\"version\":1796116294,\"bundle\":\"bundle-1796116294.zip\",\"sha256\":\"5dcc0ba8b309f50919ae3c5c37a931dd975e6a2c0bd640c339b1a347470b98d5\",\"minNativeApi\":2,\"notes\":\"Calmer screens, fair comparisons, buckets from account balances, faster on phones\",\"publishedAt\":\"2026-12-01T09:11:48.864Z\"}",
+  "signature": "c6288fde234988a7f7efa5e5a91caa8ed11bee386d24f20b741468c1ccb3e07c946a995b85979d7715e6c22c66c3c56aadae4c79660130a2c8cec7feecf56d0d"
 }
