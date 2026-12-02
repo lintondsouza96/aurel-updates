@@ -1,4 +1,4 @@
 {
-  "payload": "{\"version\":1796116294,\"bundle\":\"bundle-1796116294.zip\",\"sha256\":\"5dcc0ba8b309f50919ae3c5c37a931dd975e6a2c0bd640c339b1a347470b98d5\",\"minNativeApi\":2,\"notes\":\"Calmer screens, fair comparisons, buckets from account balances, faster on phones\",\"publishedAt\":\"2026-12-01T09:11:48.864Z\"}",
-  "signature": "c6288fde234988a7f7efa5e5a91caa8ed11bee386d24f20b741468c1ccb3e07c946a995b85979d7715e6c22c66c3c56aadae4c79660130a2c8cec7feecf56d0d"
+  "payload": "{\"version\":1796204623,\"bundle\":\"bundle-1796204623.zip\",\"sha256\":\"8f754e8746b91127fcfd202753c849e9c4edb2b60b363cf49fff1b4d556d1633\",\"minNativeApi\":2,\"notes\":\"Safe category delete, long-press select, clearer erase, faster import, plans preview\",\"publishedAt\":\"2026-12-02T09:43:51.757Z\"}",
+  "signature": "fc2787fb4e10fca45408882d5ac61c17e285ec6e640c9cf05358d61dcafb4626026691aab077b15f01b9dbf08e5a24165fc271af902e09ab0a52b660d2717b0d"
 }
