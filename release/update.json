@@ -1,0 +1,4 @@
+{
+  "payload": "{\"version\":1796204833,\"bundle\":\"bundle-1796204833.zip\",\"sha256\":\"2dd293eb2f4f0868b3449405aad15fc35597be4769337b36d503b23000cd5f08\",\"minNativeApi\":2,\"notes\":\"Safe category delete, long-press select, clearer erase, faster import, plans preview\",\"publishedAt\":\"2026-12-02T09:47:25.034Z\"}",
+  "signature": "fd4541cbfc2a6db53bc9eab4bebe12b5082997d36a8be7a923e9c06431a2cd6c2442661e7a8a730f7796db77f0157a3e03e317ccf0090030469a389aec3d6405"
+}
