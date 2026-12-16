@@ -1,4 +1,4 @@
 {
-  "payload": "{\"version\":1797360825,\"bundle\":\"bundle-1797360825.zip\",\"sha256\":\"84e68d8acac8cd8b5c94d187e39f83adad3914b3ee3d7ef328fd04e5c887b836\",\"minNativeApi\":2,\"notes\":\"Terms and consent at setup, fuller privacy policy, About and legal, trial reminders, AI labels, clearer plan prices, better contrast\",\"publishedAt\":\"2026-12-15T18:53:55.711Z\"}",
-  "signature": "89c65a5889969af521c23b2ac78e0c0cc4df59d8facb4dbf6bcafac40419b6244310c7277cfec1f5d7016fc9d1000516d0c88fa72e5f485ae369be43ec5f4409"
+  "payload": "{\"version\":1797420949,\"bundle\":\"bundle-1797420949.zip\",\"sha256\":\"6c643669db151d6dcf813447a894d3489f139143635ae93d176d74dd905b7c96\",\"minNativeApi\":2,\"notes\":\"Screens open at the top; counts read naturally (1 entry, 1 day left)\",\"publishedAt\":\"2026-12-16T11:36:03.143Z\"}",
+  "signature": "65484c8d525160d777e6777acda6782770fd7d93c580dbdca21f66ad980c0476459d712c05d6d6a4e8ea50a2f62326222591621226af0decf3e30e0a5f1ce303"
 }
